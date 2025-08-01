@@ -1,0 +1,11 @@
+@import "../../node_modules/bootstrap/scss/functions";
+@import "./utils/variables";
+@import "../../node_modules/bootstrap";
+
+@import "/assets/scss/base/base";
+
+@import "/assets/scss/layout/header";
+@import "/assets/scss/layout/footer";
+
+@import "./pages/index";
+@import "/assets/scss/pages/user";
